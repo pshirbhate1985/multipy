@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>multiply</title>
+        <style>
+            .entry {
+                color: black;
+            }
+        </style>
+    </head>
+    <body>
+    <h1>Enter 2 numbers in the textbox given below ~</h1>
+    <input type="number" id="inp1">
+    <br>
+    <br>
+    <input type="number" id="inp2">
+    <br>
+    <br>
+    <button onclick="showanswer()">Click me </button>
+    <script>
+        function  multiply(){
+            let a, b, c;
+            a = document.getElementById("inp1").value;
+            b = document.getElementById("inp2").value;
+            c = a*b;
+            return c;
+        }
+
+        function showanswer(){
+            let answer = multiply();
+            console.log("final answer is "+ answer);
+        }
+        
+        
+    </script>
+    </body>
+</html>
